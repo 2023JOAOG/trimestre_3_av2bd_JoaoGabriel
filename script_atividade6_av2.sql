@@ -367,3 +367,15 @@ INNER JOIN
     reporte_bug bug ON j.id_jogador = bug.fk_jogador
 WHERE bug.status = 'ABERTO'
 ORDER BY bug.titulo ASC;
+
+--3
+SELECT 
+    j.nickname,
+    jog.resolucao_tela,
+    jog.sensibilidade_mouse
+FROM 
+    jogador j
+INNER JOIN     
+    configuracao_jogo jog ON j.id_jogador = jog.fk_jogador
+WHERE jog.modo_janela = TRUE
+ORDER BY j.nickname ASC;
