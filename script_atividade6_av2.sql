@@ -1,23 +1,23 @@
 -- ==========================================
 -- 0. REMOÇÃO DE TABELAS EXISTENTES (CASO NECESSÁRIO)
 -- ==========================================
---DROP TABLE IF EXISTS inventario_item CASCADE;
---DROP TABLE IF EXISTS save_state CASCADE;
---DROP TABLE IF EXISTS recurso_cenario CASCADE;
---DROP TABLE IF EXISTS telemetria_partida CASCADE;
---DROP TABLE IF EXISTS evento_game_loop CASCADE;
---DROP TABLE IF EXISTS partida CASCADE;
---DROP TABLE IF EXISTS reporte_bug CASCADE;
---DROP TABLE IF EXISTS configuracao_jogo CASCADE;
---DROP TABLE IF EXISTS item_catalogo CASCADE;
---DROP TABLE IF EXISTS jogador CASCADE;
+DROP TABLE IF EXISTS inventario_item CASCADE;
+DROP TABLE IF EXISTS save_state CASCADE;
+DROP TABLE IF EXISTS recurso_cenario CASCADE;
+DROP TABLE IF EXISTS telemetria_partida CASCADE;
+DROP TABLE IF EXISTS evento_game_loop CASCADE;
+DROP TABLE IF EXISTS partida CASCADE;
+DROP TABLE IF EXISTS reporte_bug CASCADE;
+DROP TABLE IF EXISTS configuracao_jogo CASCADE;
+DROP TABLE IF EXISTS item_catalogo CASCADE;
+DROP TABLE IF EXISTS jogador CASCADE;
 
 -- Remoção dos ENUMs caso já existam
---DROP TYPE IF EXISTS status_bug_enum;
---DROP TYPE IF EXISTS tipo_causa_morte_enum;
---DROP TYPE IF EXISTS resultado_partida_enum;
---DROP TYPE IF EXISTS categoria_item_enum;
---DROP TYPE IF EXISTS tipo_perfil_user;
+DROP TYPE IF EXISTS status_bug_enum;
+DROP TYPE IF EXISTS tipo_causa_morte_enum;
+DROP TYPE IF EXISTS resultado_partida_enum;
+DROP TYPE IF EXISTS categoria_item_enum;
+DROP TYPE IF EXISTS tipo_perfil_user;
 
 -- ==========================================
 -- CRIAÇÃO DOS TIPOS ENUM
@@ -353,8 +353,8 @@ SELECT * FROM save_state;
 
 -- 10. Testar tabela inventario_item
 SELECT * FROM inventario_item;
-```[cite: 3]
-Exibindo 10_script_sleep_street.sql…
+--[cite: 3]
+--Exibindo 10_script_sleep_street.sql…
 
 --4
 SELECT 
