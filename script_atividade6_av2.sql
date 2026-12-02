@@ -379,3 +379,14 @@ INNER JOIN
     configuracao_jogo jog ON j.id_jogador = jog.fk_jogador
 WHERE jog.modo_janela = TRUE
 ORDER BY j.nickname ASC;
+
+--2
+SELECT 
+    nickname, 
+    total_partidas_jogadas, 
+    total_vitorias
+FROM 
+    jogador
+ORDER BY 
+    total_vitorias DESC
+LIMIT 4;
