@@ -353,34 +353,10 @@ SELECT * FROM save_state;
 
 -- 10. Testar tabela inventario_item
 SELECT * FROM inventario_item;
---[cite: 3]
+--```[cite: 3]
 --Exibindo 10_script_sleep_street.sql…
 
---4
-SELECT 
-    j.nickname,
-    bug.titulo,
-    bug.status
-FROM 
-    jogador j
-INNER JOIN     
-    reporte_bug bug ON j.id_jogador = bug.fk_jogador
-WHERE bug.status = 'ABERTO'
-ORDER BY bug.titulo ASC;
-
---3
-SELECT 
-    j.nickname,
-    jog.resolucao_tela,
-    jog.sensibilidade_mouse
-FROM 
-    jogador j
-INNER JOIN     
-    configuracao_jogo jog ON j.id_jogador = jog.fk_jogador
-WHERE jog.modo_janela = TRUE
-ORDER BY j.nickname ASC;
-
---2
+-- 2
 SELECT 
     nickname, 
     total_partidas_jogadas, 
@@ -390,3 +366,36 @@ FROM
 ORDER BY 
     total_vitorias DESC
 LIMIT 4;
+
+-- 3
+SELECT 
+    j.nickname, 
+    jog.resolucao_tela, 
+    jog.sensibilidade_mouse
+FROM 
+    jogador j
+INNER JOIN 
+    configuracao_jogo jog 
+    ON j.id_jogador = jog.fk_jogador
+WHERE 
+    jog.modo_janela = TRUE
+ORDER BY 
+    j.nickname ASC;
+
+
+-- 4
+SELECT 
+    j.nickname, 
+    bug.titulo, 
+    bug.status
+FROM 
+    jogador j
+INNER JOIN 
+    reporte_bug bug 
+    ON j.id_jogador = bug.fk_jogador
+WHERE 
+    bug.status = 'ABERTO'
+ORDER BY 
+    bug.titulo ASC;
+
+
